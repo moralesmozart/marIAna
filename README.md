@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mariana AI
 
-## Getting Started
+AI-first organization design platform — infinite canvas specialized for org charts.
 
-First, run the development server:
+## Stack
+
+- Next.js (App Router) + TypeScript
+- Tailwind CSS
+- React Flow (`@xyflow/react`)
+- Zustand (persisted projects + undo/redo)
+- Framer Motion / Lucide icons
+
+## Run locally
 
 ```bash
+cd mariana-ai
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Login with any email + password (local demo auth). Projects persist in `localStorage`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## What's included (v0.1)
 
-## Learn More
+- Login → Projects dashboard → Infinite whiteboard
+- Person / department / team cards with photos, tags, colors
+- Orthogonal / straight / curved connectors
+- Relationship styles (direct, dotted, shared leadership)
+- Quick-add (`+` on hover), sidebar editing, search
+- Undo / redo, auto-layout (Organize), spacing controls
+- Minimap, pan / zoom, keyboard shortcuts
+- Autosave to browser storage
 
-To learn more about Next.js, take a look at the following resources:
+## Next (from PRD)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Real auth (Auth.js) + Postgres / Prisma
+- Image storage (S3 / Supabase)
+- Templates gallery, comments, frames
+- True shared-leadership T-edges, export PNG/SVG/PDF
+- Real-time collaboration + AI assistants
